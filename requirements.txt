@@ -1,0 +1,6 @@
+langchain-google-genai
+python-dotenv
+streamlit
+langgraph
+langchain-chroma
+langchain_tavily
