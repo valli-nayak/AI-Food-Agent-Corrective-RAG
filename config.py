@@ -10,6 +10,10 @@ if not os.getenv("GOOGLE_API_KEY"):
     st.error("❌ Missing GOOGLE_API_KEY in the environment setup.")
     st.stop()
 
+if not os.getenv("LANG_CHAIN_API_KEY"):
+    st.error("❌ Misiing LANG_CHAIN_API_KEY in the environment setup.")
+    st.stop()    
+
 if not os.getenv("TAVILY_API_KEY"):
     st.error("❌ Missing TAVILY_API_KEY in the environment setup.")
     st.stop()
